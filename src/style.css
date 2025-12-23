@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", sans-serif; 
+
+  --color-primary: #ad2bee;
+  --color-primary-hover: #3ab7bf;
+  --color-background-light: #f7f6f8;
+  --color-background-dark: #1c1022;
+  --color-surface-light: #ffffff;
+  --color-surface-dark: #2d1b36;
+  --color-surface-hover: #3d254a;
+}
